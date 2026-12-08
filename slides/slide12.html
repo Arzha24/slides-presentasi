@@ -1,0 +1,258 @@
+<div class="frame s12" data-transition="slide">
+  <header>
+    <p class="eyebrow" data-in style="--d:0">Bagian II · Fiber Optik</p>
+    <h2 class="h-lg" data-in style="--d:.1">Pemasangan konektor fiber optik</h2>
+    <p class="lead" data-in style="--d:.2">Tahapan terminasi menggunakan <b>Fast Connector SC/UPC</b> — tekan <kbd>→</kbd></p>
+  </header>
+
+  <div class="grid">
+    <!-- Panel Kiri: Preview Foto Besar Dinamis -->
+    <div class="preview-col" data-in style="--d:.25">
+      <figure class="photo stage-photo">
+        <div class="ph"><i>&#9635;</i><span class="ph-label">Foto konektor yang digunakan</span></div>
+        <img class="stage-img" src="assets/20261204_114808.jpg" alt="Preview pemasangan konektor fiber optik" onerror="this.classList.add('missing')">
+        <figcaption class="stage-cap">
+          <span class="stage-badge">Konektor Praktik</span>
+          <strong class="stage-title">Fast Connector SC/UPC Fiber Optik</strong>
+          <small class="stage-desc">Digunakan untuk menghubungkan jalur kabel fiber optik ke adaptor atau perangkat jaringan.</small>
+        </figcaption>
+      </figure>
+    </div>
+
+    <!-- Panel Kanan: 6 Langkah Pemasangan Konektor + Bagan Jalur -->
+    <div class="flow-col">
+      <ol class="steps">
+        <li data-step="1" data-idx="1">
+          <span class="n">1</span>
+          <div class="txt">
+            <h3>Persiapan &amp; masukkan boot konektor</h3>
+            <p>Siapkan kabel <i>drop core</i> dan masukkan mur pengunci (<b>boot</b>) ke kabel sebelum dikupas.</p>
+          </div>
+        </li>
+        <li data-step="2" data-idx="2">
+          <span class="n">2</span>
+          <div class="txt">
+            <h3>Mengupas jaket &amp; coating serat</h3>
+            <p>Kupas kulit luar memakai <b>drop core stripper</b> dan lapisan coating dengan <b>fiber stripper</b>.</p>
+          </div>
+        </li>
+        <li data-step="3" data-idx="3">
+          <span class="n">3</span>
+          <div class="txt">
+            <h3>Membersihkan serat kaca</h3>
+            <p>Usap inti serat menggunakan tisu alkohol bebas serat agar bersih dari debu dan residu.</p>
+          </div>
+        </li>
+        <li data-step="4" data-idx="4">
+          <span class="n">4</span>
+          <div class="txt">
+            <h3>Memotong rata dengan cleaver</h3>
+            <p>Potong ujung serat memakai <b>fiber cleaver</b> hingga diperoleh bidang potong rata 90°.</p>
+          </div>
+        </li>
+        <li data-step="5" data-idx="5">
+          <span class="n">5</span>
+          <div class="txt">
+            <h3>Memasukkan &amp; mengunci serat ke konektor</h3>
+            <p>Dorong serat ke <b>Fast Connector</b> sampai inti sedikit melengkung, lalu kunci tuas penahan.</p>
+          </div>
+        </li>
+        <li class="hl" data-step="6" data-idx="6">
+          <span class="n">6</span>
+          <div class="txt">
+            <h3>Memasang housing SC/UPC</h3>
+            <p>Putar balik mur <i>boot</i> dan pasang rumah konektor biru hingga terkunci rapat.</p>
+          </div>
+        </li>
+      </ol>
+
+      <div class="card chain" data-step="6" data-anim="zoom">
+        <span class="node">Kabel FO</span><i class="arr"></i>
+        <span class="node hl">Fast Connector SC/UPC</span><i class="arr"></i>
+        <span class="node">Perangkat</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<style>
+  .s12 {
+    background:
+      radial-gradient(1000px 700px at 0% 100%, rgba(98, 178, 234, .10), transparent 60%),
+      radial-gradient(900px 600px at 100% 0%, rgba(255, 138, 31, .09), transparent 60%),
+      var(--bg);
+    overflow: hidden;
+    padding-top: 90px;
+    padding-bottom: 105px;
+
+    .photo { position: relative; margin: 0; border-radius: 22px; overflow: hidden; border: 1px solid var(--line); background: #0a0807; }
+    .photo .ph {
+      position: absolute; inset: 0; display: grid; place-content: center; justify-items: center; gap: 10px;
+      padding: 24px; text-align: center; font: 600 18px/1.35 var(--mono); letter-spacing: .05em; color: var(--dim);
+      background: repeating-linear-gradient(135deg, rgba(255, 255, 255, .035) 0 12px, transparent 12px 24px);
+    }
+    .photo .ph i { font-style: normal; font-size: 38px; opacity: .6; }
+    .photo img {
+      position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
+      transition: opacity .35s var(--ease), transform .5s var(--ease);
+    }
+    .photo img.missing { display: none; }
+    .photo img.swapping { opacity: .25; transform: scale(1.02); }
+
+    header { position: relative; z-index: 2; }
+    .eyebrow { margin-bottom: 16px; }
+    .h-lg { font-size: 62px; }
+    .lead { font-size: 25px; margin-top: 12px; }
+    .lead b { color: var(--fg); font-weight: 700; }
+
+    .grid { display: grid; grid-template-columns: 640px minmax(0, 1fr); gap: 46px; margin-top: 28px; align-items: stretch; }
+
+    /* ── Panel Kiri: Foto Besar ─────────────────────────────── */
+    .preview-col { display: flex; }
+    .stage-photo { width: 100%; height: 636px; box-shadow: 0 24px 60px rgba(0, 0, 0, .55); }
+    .stage-cap {
+      position: absolute; left: 0; right: 0; bottom: 0;
+      padding: 64px 26px 22px;
+      background: linear-gradient(transparent, rgba(8, 6, 5, .78) 38%, rgba(8, 6, 5, .96));
+      display: flex; flex-direction: column; gap: 6px;
+    }
+    .stage-badge {
+      align-self: flex-start;
+      padding: 5px 12px; border-radius: 8px;
+      background: var(--blue); color: #071420;
+      font: 800 14px/1 var(--mono); letter-spacing: .1em; text-transform: uppercase;
+    }
+    .stage-title { font: 800 28px/1.15 var(--font); color: var(--fg); letter-spacing: -.02em; }
+    .stage-desc { font: 400 18px/1.35 var(--font); color: var(--muted); }
+
+    /* ── Panel Kanan: 6 Langkah + Chain ─────────────────────── */
+    .flow-col { display: flex; flex-direction: column; justify-content: space-between; }
+
+    .steps { position: relative; display: grid; gap: 6px; }
+    .steps::before { content: ""; position: absolute; left: 20px; top: 28px; bottom: 28px; width: 3px; background: var(--line); }
+    .steps::after {
+      content: ""; position: absolute; left: 20px; top: 28px; width: 3px;
+      height: calc((max(var(--step, 0), 1) - 1) / 5 * (100% - 56px));
+      background: linear-gradient(var(--blue), var(--accent));
+      box-shadow: 0 0 12px rgba(98, 178, 234, .5);
+      transition: height .7s var(--ease);
+    }
+    .steps li {
+      position: relative; z-index: 1;
+      display: flex; align-items: center; gap: 16px;
+      padding: 7px 14px 7px 0; border-radius: 14px;
+      cursor: pointer; transition: background .25s;
+    }
+    .steps li:hover { background: rgba(255, 255, 255, .03); }
+    .steps li.is-current .n {
+      background: var(--blue); color: #071420;
+      box-shadow: 0 0 22px rgba(98, 178, 234, .75);
+    }
+    .steps li.is-current h3 { color: var(--blue); }
+
+    .n {
+      flex: none; display: grid; place-content: center;
+      width: 42px; height: 42px; border-radius: 50%;
+      background: var(--bg); border: 3px solid var(--blue);
+      color: var(--fg); font: 700 19px/1 var(--mono);
+      transition: background .3s, color .3s, box-shadow .3s;
+    }
+    li.hl .n { border-color: var(--accent); }
+    li.hl.is-current .n { background: var(--accent); color: #1a0f05; box-shadow: 0 0 22px rgba(255, 138, 31, .75); }
+    li.hl.is-current h3 { color: var(--accent-2); }
+
+    .steps h3 { font: 700 24px/1.15 var(--font); letter-spacing: -.015em; transition: color .25s; }
+    .steps p { margin-top: 3px; font-size: 18px; line-height: 1.3; color: var(--muted); }
+    .steps p b { color: var(--fg); font-weight: 600; }
+    .steps p i { color: var(--accent-2); font-style: italic; }
+
+    .chain { display: flex; align-items: center; gap: 12px; margin-top: 14px; padding: 16px 20px; border-radius: 18px; }
+    .node { flex: 1; text-align: center; padding: 11px 8px; border: 1px solid var(--line); border-radius: 12px; background: rgba(255, 255, 255, .03); font: 700 20px/1.2 var(--font); }
+    .node.hl { border-color: rgba(98, 178, 234, .6); background: rgba(98, 178, 234, .14); color: var(--blue); }
+    .arr { flex: none; position: relative; width: 32px; height: 4px; border-radius: 4px; background: var(--line); }
+    .arr::before { content: ""; position: absolute; right: -2px; top: -7px; border-left: 12px solid rgba(255, 238, 220, .35); border-top: 9px solid transparent; border-bottom: 9px solid transparent; }
+  }
+</style>
+
+<script>
+  const STAGE_DATA = [
+    {
+      src: 'assets/20261204_114808.jpg',
+      badge: 'Konektor Praktik',
+      title: 'Fast Connector SC/UPC Fiber Optik',
+      desc: 'Digunakan untuk menghubungkan jalur kabel fiber optik ke adaptor atau perangkat jaringan.'
+    },
+    {
+      src: 'assets/20261207_083425.jpg',
+      badge: 'Tahap 01 · Persiapan',
+      title: 'Menyiapkan Kabel & Boot Konektor',
+      desc: 'Siapkan kabel drop core dan masukkan selongsong mur pengunci (boot) ke kabel lebih dulu.'
+    },
+    {
+      src: 'assets/20261207_083524.jpg',
+      badge: 'Tahap 02 · Pengupasan',
+      title: 'Mengupas Jaket & Coating Serat',
+      desc: 'Kupas kulit luar kabel memakai drop core stripper dan lapisan coating memakai fiber stripper.'
+    },
+    {
+      src: 'assets/20261207_083603.jpg',
+      badge: 'Tahap 03 · Pembersihan',
+      title: 'Membersihkan Serat Kaca',
+      desc: 'Usap serat kaca dengan tisu alkohol bebas serat agar bersih dari debu dan sisa coating.'
+    },
+    {
+      src: 'assets/20261207_083653.jpg',
+      badge: 'Tahap 04 · Cleaving',
+      title: 'Memotong Rata dengan Fiber Cleaver',
+      desc: 'Potong ujung serat menggunakan fiber cleaver untuk mendapatkan sudut potong 90° yang rata.'
+    },
+    {
+      src: 'assets/IMG-20261208-WA0035.jpg',
+      badge: 'Tahap 05 · Terminasi',
+      title: 'Memasukkan & Mengunci Serat',
+      desc: 'Dorong serat ke dalam Fast Connector hingga inti sedikit melengkung, lalu kunci tuas penahan.'
+    },
+    {
+      src: 'assets/IMG-20261208-WA0038.jpg',
+      badge: 'Tahap 06 · Selesai',
+      title: 'Memasang Mur Boot & Housing SC/UPC',
+      desc: 'Putar mur pengunci dan pasang rumah konektor biru SC/UPC hingga terkunci rapat.'
+    }
+  ];
+
+  const imgEl = root.querySelector('.stage-img');
+  const phLabel = root.querySelector('.ph-label');
+  const badgeEl = root.querySelector('.stage-badge');
+  const titleEl = root.querySelector('.stage-title');
+  const descEl = root.querySelector('.stage-desc');
+  const items = [...root.querySelectorAll('[data-idx]')];
+  let activeIdx = 0;
+
+  function renderStage(idx) {
+    activeIdx = idx;
+    const d = STAGE_DATA[idx] || STAGE_DATA[0];
+    items.forEach(el => el.classList.toggle('is-current', Number(el.dataset.idx) === idx));
+
+    badgeEl.textContent = d.badge;
+    titleEl.textContent = d.title;
+    descEl.textContent = d.desc;
+    phLabel.textContent = d.title;
+
+    if (imgEl.getAttribute('src') !== d.src) {
+      imgEl.classList.add('swapping');
+      imgEl.classList.remove('missing');
+      imgEl.src = d.src;
+      requestAnimationFrame(() => imgEl.classList.remove('swapping'));
+    }
+  }
+
+  items.forEach(el => {
+    el.addEventListener('click', () => {
+      const idx = Number(el.dataset.idx);
+      if (el.classList.contains('is-shown')) renderStage(idx);
+    });
+  });
+
+  onStep(n => renderStage(n));
+  onEnter(() => renderStage(activeIdx));
+</script>

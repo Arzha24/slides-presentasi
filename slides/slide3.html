@@ -1,0 +1,104 @@
+<div class="frame s3" data-transition="slide">
+  <header>
+    <p class="eyebrow" data-in style="--d:0">Bagian I · Kabel LAN</p>
+    <h2 class="h-lg" data-in style="--d:.1">Pengenalan kabel LAN</h2>
+  </header>
+
+  <div class="grid">
+    <div data-in style="--d:.2">
+      <figure class="photo" style="aspect-ratio: 4 / 3.1" data-asset="assets/20261204_115046.jpg"><div class="ph"><i>&#9635;</i><span>Foto kabel LAN yang dipakai saat praktik</span></div><img src="assets/20261204_115046.jpg" alt="Foto kabel LAN yang dipakai saat praktik" onerror="this.classList.add('missing')"><figcaption class="cap">Kabel LAN yang digunakan saat praktik</figcaption></figure>
+    </div>
+
+    <div class="right">
+      <ol class="points">
+        <li data-step="1">
+          <span class="n">1</span>
+          <div><h3>Apa itu kabel LAN?</h3><p>Kabel jaringan berisi pasangan kabel tembaga berpilin, dengan konektor RJ45 di kedua ujungnya.</p></div>
+        </li>
+        <li data-step="2">
+          <span class="n">2</span>
+          <div><h3>Fungsinya</h3><p>Media penghantar data antar perangkat melalui jaringan kabel.</p></div>
+        </li>
+        <li data-step="3">
+          <span class="n">3</span>
+          <div><h3>Contoh penggunaan</h3><p>Menghubungkan komputer atau perangkat jaringan, misalnya komputer ke switch.</p></div>
+        </li>
+      </ol>
+
+      <div class="card net" data-step="4" data-anim="zoom">
+        <div class="dev">
+          <svg viewBox="0 0 96 80" aria-hidden="true"><rect x="10" y="6" width="76" height="50" rx="6" fill="none" stroke="currentColor" stroke-width="5"/><path d="M36 70h24M48 56v14" stroke="currentColor" stroke-width="5" stroke-linecap="round"/></svg>
+          Komputer
+        </div>
+        <div class="lk"><span>Kabel LAN</span><i></i></div>
+        <div class="dev">
+          <svg viewBox="0 0 96 80" aria-hidden="true"><rect x="6" y="22" width="84" height="36" rx="6" fill="none" stroke="currentColor" stroke-width="5"/><path d="M22 40v6M36 40v6M50 40v6M64 40v6M78 40v6" stroke="currentColor" stroke-width="5" stroke-linecap="round"/></svg>
+          Switch
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<style>
+  .s3 {
+    background:
+      radial-gradient(900px 600px at 0% 100%, rgba(98, 178, 234, .10), transparent 60%),
+      var(--bg);
+    overflow: hidden;
+
+        /* ── bagian bersama: slot foto + chip verifikasi ── */
+    .photo { position: relative; margin: 0; border-radius: 16px; overflow: hidden; border: 1px solid var(--line); background: #0a0807; min-height: 0; }
+    .photo .ph {
+      position: absolute; inset: 0; display: grid; place-content: center; justify-items: center; gap: 8px;
+      padding: 14px; text-align: center; font: 600 17px/1.3 var(--mono); letter-spacing: .05em; color: var(--dim);
+      background: repeating-linear-gradient(135deg, rgba(255, 255, 255, .035) 0 12px, transparent 12px 24px);
+    }
+    .photo .ph i { font-style: normal; font-size: 30px; opacity: .6; }
+    .photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    .photo img.missing { display: none; }
+    .photo .cap {
+      position: absolute; left: 0; right: 0; bottom: 0; padding: 30px 16px 11px;
+      font: 500 18px/1.25 var(--font); color: var(--fg);
+      background: linear-gradient(transparent, rgba(8, 6, 5, .9));
+    }
+    .vf {
+      display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px; border-radius: 9px;
+      border: 2px dashed #ffd84d; background: rgba(255, 216, 77, .12); color: #ffe27a;
+      font: 700 17px/1.1 var(--mono); letter-spacing: .03em; white-space: nowrap; vertical-align: middle;
+    }
+    .vf::before { content: "\270E"; }
+
+    header { position: relative; z-index: 2; }
+    .h-lg { font-size: 68px; }
+
+    .grid { display: grid; grid-template-columns: 760px minmax(0, 1fr); gap: 70px; margin-top: 46px; align-items: start; }
+
+    .points { display: grid; gap: 14px; }
+    .points li { display: flex; gap: 22px; align-items: flex-start; padding: 20px 0 18px; border-top: 1px solid var(--line); }
+    .n {
+      flex: none; display: grid; place-content: center; width: 46px; height: 46px; border-radius: 50%;
+      background: var(--accent); color: #1a0f05; font: 700 22px/1 var(--mono);
+    }
+    .points h3 { font: 800 36px/1.1 var(--font); letter-spacing: -.025em; }
+    .points p { margin-top: 8px; font-size: 25px; line-height: 1.4; color: var(--muted); }
+
+    .net { display: flex; align-items: center; gap: 22px; margin-top: 22px; padding: 26px 34px; border-radius: 22px; }
+    .dev { flex: none; display: grid; justify-items: center; gap: 10px; width: 150px; font: 600 22px/1 var(--font); color: var(--muted); }
+    .dev svg { width: 86px; height: 72px; color: var(--blue); }
+    .lk { position: relative; flex: 1; height: 4px; border-radius: 4px; background: rgba(98, 178, 234, .35); }
+    .lk span { position: absolute; left: 50%; top: -42px; transform: translateX(-50%); font: 600 18px/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--blue); white-space: nowrap; }
+    .lk i {
+      position: absolute; top: 50%; left: 0; width: 16px; height: 16px; margin-top: -8px; border-radius: 50%;
+      background: var(--accent); box-shadow: 0 0 18px var(--accent);
+      animation: s3-packet 1.9s var(--ease-io) infinite;
+    }
+  }
+
+  @keyframes s3-packet {
+    0%   { left: 0; opacity: 0; }
+    15%  { opacity: 1; }
+    85%  { opacity: 1; }
+    100% { left: calc(100% - 16px); opacity: 0; }
+  }
+</style>

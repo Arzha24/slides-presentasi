@@ -1,0 +1,107 @@
+<div class="frame s16" data-transition="slide">
+  <header>
+    <p class="eyebrow" data-in style="--d:0">Bagian IV · Rangkuman</p>
+    <h2 class="h-lg" data-in style="--d:.1">Perbandingan dan hasil pembelajaran</h2>
+  </header>
+
+  <div class="mid">
+    <div class="card table" data-in style="--d:.2">
+      <div class="row head">
+        <span></span>
+        <span class="c lan">Kabel LAN</span>
+        <span class="c fo">Fiber Optik</span>
+        <span class="c ap">Access Point</span>
+      </div>
+
+      <div class="row" data-step="1">
+        <span class="k">Media / fokus</span>
+        <span>Sinyal listrik melalui kabel tembaga</span>
+        <span>Sinyal cahaya melalui serat optik</span>
+        <span>Sinyal nirkabel (Wi-Fi) &amp; kontrol akses</span>
+      </div>
+      <div class="row" data-step="2">
+        <span class="k">Praktik utama</span>
+        <span>Pembuatan kabel dan pemasangan RJ45</span>
+        <span>Penyambungan serat dan pemasangan konektor</span>
+        <span>Login router, ubah SSID/password &amp; blokir URL</span>
+      </div>
+      <div class="row" data-step="3">
+        <span class="k">Alat / antarmuka</span>
+        <span>Tang crimping, RJ45, LAN tester</span>
+        <span>Fusion splicer, cleaver, stripper, OPM</span>
+        <span>Router / AP &amp; halaman web admin</span>
+      </div>
+      <div class="row" data-step="4">
+        <span class="k">Pengujian</span>
+        <span>Pemeriksaan pin kabel &amp; koneksi Peer-to-Peer</span>
+        <span>Pengukuran daya optik (OPM) &amp; koneksi AP</span>
+        <span>Koneksi Wi-Fi baru &amp; verifikasi blokir URL</span>
+      </div>
+    </div>
+
+    <div class="shots" data-in style="--d:.35">
+      <figure class="photo" data-asset="assets/terbaik_lan.jpg"><div class="ph"><i>&#9635;</i><span>Foto terbaik praktik Kabel LAN</span></div><img src="assets/20261130_113310.jpg" alt="Foto terbaik praktik Kabel LAN" onerror="this.classList.add('missing')"><figcaption class="cap">Praktik Kabel LAN</figcaption></figure>
+      <figure class="photo" data-asset="assets/terbaik_fo.jpg"><div class="ph"><i>&#9635;</i><span>Foto terbaik praktik Fiber Optik</span></div><img src="assets/20261204_114934.jpg" alt="Foto terbaik praktik Fiber Optik" onerror="this.classList.add('missing')"><figcaption class="cap">Praktik Fiber Optik</figcaption></figure>
+      <figure class="photo" data-asset="assets/ap_wireless.jpg"><div class="ph"><i>&#9635;</i><span>Foto konfigurasi Access Point</span></div><img src="assets/WhatsApp Image 2026-12-07 at 12.12.35 PM (2).jpeg" alt="Foto konfigurasi Access Point" onerror="this.classList.add('missing')"><figcaption class="cap">Konfigurasi Access Point</figcaption></figure>
+    </div>
+  </div>
+
+  <p class="lbl" data-step="5">Hasil pembelajaran</p>
+  <ol class="outs">
+    <li data-step="5"><b>01</b>Mengenali media transmisi jaringan kabel</li>
+    <li data-step="5"><b>02</b>Mengidentifikasi alat dan bahan</li>
+    <li data-step="5"><b>03</b>Mempraktikkan pembuatan kabel LAN</li>
+    <li data-step="5"><b>04</b>Memahami alur penyambungan fiber optik</li>
+    <li data-step="5"><b>05</b>Mengonfigurasi SSID, password, dan blokir URL AP</li>
+    <li data-step="5"><b>06</b>Melakukan atau mengamati pengujian hasil praktik</li>
+  </ol>
+</div>
+
+<style>
+  .s16 {
+    background:
+      radial-gradient(1000px 700px at 100% 0%, rgba(255, 138, 31, .09), transparent 60%),
+      radial-gradient(900px 600px at 0% 100%, rgba(98, 178, 234, .08), transparent 60%),
+      var(--bg);
+    overflow: hidden;
+    padding-top: 96px;
+    padding-bottom: 110px;
+
+    .photo { position: relative; margin: 0; border-radius: 14px; overflow: hidden; border: 1px solid var(--line); background: #0a0807; min-height: 0; }
+    .photo .ph {
+      position: absolute; inset: 0; display: grid; place-content: center; justify-items: center; gap: 4px;
+      padding: 10px; text-align: center; font: 600 14px/1.25 var(--mono); letter-spacing: .04em; color: var(--dim);
+      background: repeating-linear-gradient(135deg, rgba(255, 255, 255, .035) 0 12px, transparent 12px 24px);
+    }
+    .photo .ph i { font-style: normal; font-size: 22px; opacity: .6; }
+    .photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    .photo img.missing { display: none; }
+    .photo .cap {
+      position: absolute; left: 0; right: 0; bottom: 0; padding: 22px 14px 8px;
+      font: 500 16px/1.2 var(--font); color: var(--fg);
+      background: linear-gradient(transparent, rgba(8, 6, 5, .92));
+    }
+
+    header { position: relative; z-index: 2; }
+    .h-lg { font-size: 62px; }
+
+    .mid { display: grid; grid-template-columns: minmax(0, 1fr) 360px; gap: 24px; margin-top: 26px; }
+
+    .table { padding: 6px 24px; }
+    .row { display: grid; grid-template-columns: 175px repeat(3, minmax(0, 1fr)); gap: 18px; align-items: center; padding: 15px 0; border-top: 1px solid var(--line); font-size: 20px; line-height: 1.32; color: var(--muted); }
+    .row.head { border-top: 0; padding: 12px 0 10px; }
+    .c { font: 800 26px/1 var(--font); letter-spacing: -.02em; }
+    .c.lan { color: var(--blue); }
+    .c.fo { color: var(--accent); }
+    .c.ap { color: var(--green); }
+    .k { font: 600 15px/1.35 var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--dim); }
+
+    .shots { display: flex; flex-direction: column; gap: 10px; }
+    .shots .photo { flex: 1; min-height: 0; }
+
+    .lbl { margin-top: 22px; font: 600 17px/1 var(--mono); letter-spacing: .18em; text-transform: uppercase; color: var(--accent); }
+    .outs { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 14px; margin-top: 12px; }
+    .outs li { padding: 14px 16px 16px; border: 1px solid var(--line); border-radius: 16px; background: var(--surface); font: 600 19px/1.28 var(--font); }
+    .outs b { display: block; margin-bottom: 6px; font: 700 16px/1 var(--mono); letter-spacing: .1em; color: var(--accent); }
+  }
+</style>

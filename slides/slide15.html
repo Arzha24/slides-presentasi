@@ -1,0 +1,147 @@
+<div class="frame s15" data-transition="slide">
+  <header>
+    <p class="eyebrow" data-in style="--d:0">Bagian III · Konfigurasi Access Point</p>
+    <h2 class="h-lg" data-in style="--d:.1">Konfigurasi Access Point</h2>
+    <p class="lead" data-in style="--d:.2">Pengaturan layanan nirkabel melalui halaman admin router — tekan <kbd>→</kbd>.</p>
+  </header>
+
+  <div class="cols">
+    <article class="card step-card" data-step="1" data-anim="zoom">
+      <div class="card-head">
+        <span class="num">01</span>
+        <h3>Login Halaman Router</h3>
+      </div>
+      <figure class="photo" style="aspect-ratio: 16 / 10" data-asset="assets/ap_login.jpg">
+        <div class="ph"><i>&#9635;</i><span>Foto halaman login router</span></div>
+        <img src="assets/WhatsApp Image 2026-12-07 at 12.12.35 PM.jpeg" alt="Foto halaman login router" onerror="this.classList.add('missing')">
+        <figcaption class="cap">Halaman login web admin router</figcaption>
+      </figure>
+      <ul>
+        <li>Hubungkan perangkat ke router melalui kabel LAN atau Wi-Fi default.</li>
+        <li>Akses alamat IP Gateway router di browser dan masuk menggunakan akun administrator.</li>
+      </ul>
+    </article>
+
+    <article class="card step-card" data-step="2" data-anim="zoom">
+      <div class="card-head">
+        <span class="num">02</span>
+        <h3>Konfigurasi Wireless</h3>
+      </div>
+      <figure class="photo" style="aspect-ratio: 16 / 10" data-asset="assets/ap_wireless.jpg">
+        <div class="ph"><i>&#9635;</i><span>Foto konfigurasi wireless (SSID &amp; password)</span></div>
+        <img src="assets/WhatsApp Image 2026-12-07 at 12.12.35 PM (1).jpeg" alt="Foto konfigurasi wireless SSID dan password" onerror="this.classList.add('missing')">
+        <figcaption class="cap">Pengaturan nama Wi-Fi &amp; kata sandi</figcaption>
+      </figure>
+      <ul>
+        <li>Ganti nama jaringan Wi-Fi (<b>SSID</b>) pada menu pengaturan <i>Network / basic setting</i>.</li>
+        <li>Atur keamanan jaringan (<b>WPA2-PSK</b>) dan tetapkan password baru.</li>
+      </ul>
+    </article>
+
+    <article class="card step-card" data-step="3" data-anim="zoom">
+      <div class="card-head">
+        <span class="num">03</span>
+        <h3>Blokir URL</h3>
+      </div>
+      <figure class="photo" style="aspect-ratio: 16 / 10" data-asset="assets/ap_blokir_url.jpg">
+        <div class="ph"><i>&#9635;</i><span>Foto konfigurasi blokir URL</span></div>
+        <img src="assets/WhatsApp Image 2026-12-07 at 12.12.35 PM (2).jpeg" alt="Foto konfigurasi blokir URL" onerror="this.classList.add('missing')">
+        <figcaption class="cap">Pengaturan URL Filtering / Access Control</figcaption>
+      </figure>
+      <ul>
+        <li>Buka menu <i>Security / Wan Access / URL Filter</i> di halaman konfigurasi router.</li>
+        <li>Masukkan alamat situs atau kata kunci domain yang ingin diblokir, lalu simpan pengaturan.</li>
+      </ul>
+    </article>
+  </div>
+
+  <div class="flow" data-step="4">
+    <span class="lbl">Alur konfigurasi</span>
+    <div class="pills">
+      <span class="pill"><b>1</b>Akses IP Router</span><i class="conn"></i>
+      <span class="pill"><b>2</b>Login Admin</span><i class="conn"></i>
+      <span class="pill"><b>3</b>Ubah SSID &amp; Password</span><i class="conn"></i>
+      <span class="pill"><b>4</b>Set Blokir URL</span><i class="conn"></i>
+      <span class="pill"><b>5</b>Simpan &amp; Uji</span>
+    </div>
+  </div>
+</div>
+
+<style>
+  .s15 {
+    --tone: var(--green);
+    background:
+      radial-gradient(1000px 700px at 100% 0%, rgba(139, 214, 154, .11), transparent 60%),
+      radial-gradient(900px 600px at 0% 100%, rgba(98, 178, 234, .08), transparent 60%),
+      var(--bg);
+    overflow: hidden;
+    padding-top: 96px;
+    padding-bottom: 110px;
+
+    .photo { position: relative; margin: 0; border-radius: 14px; overflow: hidden; border: 1px solid var(--line); background: #0a0807; min-height: 0; }
+    .photo .ph {
+      position: absolute; inset: 0; display: grid; place-content: center; justify-items: center; gap: 8px;
+      padding: 14px; text-align: center; font: 600 16px/1.3 var(--mono); letter-spacing: .05em; color: var(--dim);
+      background: repeating-linear-gradient(135deg, rgba(255, 255, 255, .035) 0 12px, transparent 12px 24px);
+    }
+    .photo .ph i { font-style: normal; font-size: 30px; opacity: .6; }
+    .photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    .photo img.missing { display: none; }
+    .photo .cap {
+      position: absolute; left: 0; right: 0; bottom: 0; padding: 26px 14px 10px;
+      font: 500 16px/1.25 var(--font); color: var(--fg);
+      background: linear-gradient(transparent, rgba(8, 6, 5, .92));
+    }
+
+    header { position: relative; z-index: 2; }
+    .eyebrow { color: var(--green); }
+    .h-lg { font-size: 64px; }
+    .lead { font-size: 26px; margin-top: 14px; }
+
+    .cols { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; margin-top: 28px; }
+    .step-card { padding: 22px 24px 24px; display: flex; flex-direction: column; gap: 16px; border-radius: 22px; }
+
+    .card-head { display: flex; align-items: center; gap: 14px; }
+    .num {
+      flex: none; display: grid; place-content: center; width: 42px; height: 42px; border-radius: 12px;
+      background: var(--green); color: #0c170f; font: 800 19px/1 var(--mono);
+    }
+    .card-head h3 { font: 800 31px/1.08 var(--font); letter-spacing: -.025em; }
+
+    ul { display: grid; gap: 10px; }
+    li { position: relative; padding-left: 22px; font-size: 20px; line-height: 1.38; color: var(--muted); }
+    li::before { content: ""; position: absolute; left: 0; top: 11px; width: 8px; height: 8px; border-radius: 50%; background: var(--green); }
+    li b { color: var(--fg); font-weight: 700; }
+    li i { color: var(--accent-2); font-style: italic; }
+
+    .flow { display: flex; align-items: center; gap: 24px; margin-top: 24px; }
+    .lbl { flex: none; width: 170px; font: 600 16px/1.4 var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--dim); }
+    .pills { display: flex; align-items: center; flex: 1; }
+    .pill {
+      flex: none; display: flex; align-items: center; gap: 11px;
+      padding: 12px 18px 12px 13px; border: 1px solid var(--line); border-radius: 999px;
+      background: var(--surface); font: 700 20px/1 var(--font);
+    }
+    .pill b {
+      display: grid; place-content: center; width: 30px; height: 30px; border-radius: 50%;
+      background: var(--green); color: #0c170f; font: 800 15px/1 var(--mono);
+    }
+    .conn { position: relative; flex: 1; min-width: 18px; height: 4px; border-radius: 4px; background: var(--line); }
+    .conn::before {
+      content: ""; position: absolute; right: -2px; top: -8px;
+      border-left: 14px solid rgba(255, 238, 220, .28); border-top: 10px solid transparent; border-bottom: 10px solid transparent;
+    }
+    .conn::after {
+      content: ""; position: absolute; top: 50%; left: 0; width: 12px; height: 12px; margin-top: -6px; border-radius: 50%;
+      background: var(--green); box-shadow: 0 0 14px var(--green);
+      animation: s15-packet 1.9s var(--ease-io) infinite;
+    }
+  }
+
+  @keyframes s15-packet {
+    0%   { left: 0; opacity: 0; }
+    15%  { opacity: 1; }
+    85%  { opacity: 1; }
+    100% { left: calc(100% - 12px); opacity: 0; }
+  }
+</style>

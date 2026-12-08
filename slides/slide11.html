@@ -1,0 +1,82 @@
+<div class="frame s11" data-transition="slide">
+  <header>
+    <p class="eyebrow" data-in style="--d:0">Bagian II · Fiber Optik</p>
+    <h2 class="h-lg" data-in style="--d:.1">Alat dan bahan fiber optik</h2>
+    <p class="lead" data-in style="--d:.2">Enam perlengkapan utama dalam praktik fiber optik.</p>
+  </header>
+
+  <div class="tools">
+    <article class="card tool" data-step="1" data-anim="zoom">
+      <figure class="photo" style="width: 200px; height: 200px" data-asset="assets/fo_alat_splicer.jpg"><div class="ph"><i>&#9635;</i><span>Foto fusion splicer</span></div><img src="assets/20261204_114934.jpg" alt="Foto fusion splicer" onerror="this.classList.add('missing')"></figure>
+      <div><h3>Fusion splicer</h3><p>Menyambung serat optik dengan metode fusi (dilebur).</p></div>
+    </article>
+
+    <article class="card tool" data-step="2" data-anim="zoom">
+      <figure class="photo" style="width: 200px; height: 200px" data-asset="assets/fo_alat_cleaver.jpg"><div class="ph"><i>&#9635;</i><span>Foto fiber cleaver</span></div><img src="assets/20261204_114756.jpg" alt="Foto fiber cleaver" onerror="this.classList.add('missing')"></figure>
+      <div><h3>Fiber cleaver</h3><p>Memotong ujung serat agar bidang potongnya rata.</p></div>
+    </article>
+
+    <article class="card tool" data-step="3" data-anim="zoom">
+      <figure class="photo" style="width: 200px; height: 200px" data-asset="assets/fo_alat_stripper.jpg"><div class="ph"><i>&#9635;</i><span>Foto drop core &amp; fiber stripper</span></div><img src="assets/20261207_082640.jpg" alt="Foto drop core &amp; fiber stripper" onerror="this.classList.add('missing')"></figure>
+      <div><h3>Drop core &amp; fiber stripper</h3><p>Mengupas jaket kabel drop core dan lapisan pelindung serat.</p></div>
+    </article>
+
+    <article class="card tool" data-step="4" data-anim="zoom">
+      <figure class="photo" style="width: 200px; height: 200px" data-asset="assets/fo_alat_opm.jpg"><div class="ph"><i>&#9635;</i><span>Foto Optical Power Meter</span></div><img src="assets/uji_opm.jpeg" alt="Foto Optical Power Meter" onerror="this.classList.add('missing')"></figure>
+      <div><h3>Optical Power Meter</h3><p>OPM — mengukur daya optik yang diterima.</p></div>
+    </article>
+
+    <article class="card tool" data-step="5" data-anim="zoom">
+      <figure class="photo" style="width: 200px; height: 200px" data-asset="assets/fo_alat_pigtail.jpg"><div class="ph"><i>&#9635;</i><span>Foto konektor / pigtail</span></div><img src="assets/20261207_082842.jpg" alt="Foto konektor / pigtail" onerror="this.classList.add('missing')"></figure>
+      <div><h3>Konektor / pigtail</h3><p>Penghubung serat ke adaptor atau perangkat.</p></div>
+    </article>
+
+    <article class="card tool" data-step="6" data-anim="zoom">
+      <figure class="photo" style="width: 200px; height: 200px" data-asset="assets/fo_alat_protection_sleeve.jpg"><div class="ph"><i>&#9635;</i><span>Foto protection sleeve</span></div><img src="assets/20261204_114956.jpg" alt="Foto protection sleeve" onerror="this.classList.add('missing')"></figure>
+      <div><h3>Protection sleeve</h3><p>Selongsong heat-shrink berbatang baja tipis untuk melindungi titik sambungan.</p></div>
+    </article>
+  </div>
+</div>
+
+<style>
+  .s11 {
+    background:
+      radial-gradient(900px 600px at 100% 0%, rgba(255, 138, 31, .10), transparent 60%),
+      var(--bg);
+    overflow: hidden;
+
+        /* ── bagian bersama: slot foto + chip verifikasi ── */
+    .photo { position: relative; margin: 0; border-radius: 16px; overflow: hidden; border: 1px solid var(--line); background: #0a0807; min-height: 0; }
+    .photo .ph {
+      position: absolute; inset: 0; display: grid; place-content: center; justify-items: center; gap: 8px;
+      padding: 14px; text-align: center; font: 600 17px/1.3 var(--mono); letter-spacing: .05em; color: var(--dim);
+      background: repeating-linear-gradient(135deg, rgba(255, 255, 255, .035) 0 12px, transparent 12px 24px);
+    }
+    .photo .ph i { font-style: normal; font-size: 30px; opacity: .6; }
+    .photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    .photo img.missing { display: none; }
+    .photo .cap {
+      position: absolute; left: 0; right: 0; bottom: 0; padding: 30px 16px 11px;
+      font: 500 18px/1.25 var(--font); color: var(--fg);
+      background: linear-gradient(transparent, rgba(8, 6, 5, .9));
+    }
+    .vf {
+      display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px; border-radius: 9px;
+      border: 2px dashed #ffd84d; background: rgba(255, 216, 77, .12); color: #ffe27a;
+      font: 700 17px/1.1 var(--mono); letter-spacing: .03em; white-space: nowrap; vertical-align: middle;
+    }
+    .vf::before { content: "\270E"; }
+
+    header { position: relative; z-index: 2; }
+    .h-lg { font-size: 68px; }
+    .lead { font-size: 28px; margin-top: 16px; }
+    .vf-wrap { position: absolute; right: 0; top: 4px; }
+
+    .tools { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; margin-top: 44px; }
+    .tool { display: flex; align-items: center; gap: 24px; padding: 16px 24px 16px 16px; border-radius: 22px; min-width: 0; }
+    .tool .photo { flex: none; border-radius: 14px; }
+    .tool .photo .ph span { font-size: 14px; }
+    .tool h3 { font: 800 31px/1.08 var(--font); letter-spacing: -.025em; }
+    .tool p { margin-top: 10px; font-size: 22px; line-height: 1.35; color: var(--muted); }
+  }
+</style>

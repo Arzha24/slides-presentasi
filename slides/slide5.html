@@ -1,0 +1,130 @@
+<div class="frame s5" data-transition="fade">
+  <header>
+    <p class="eyebrow" data-in style="--d:0">Bagian I · Kabel LAN</p>
+    <h2 class="h-lg" data-in style="--d:.1">Standar warna &amp; susunan RJ45</h2>
+  </header>
+
+  <div class="top">
+    <section class="card std" data-step="1" data-anim="left">
+      <h3>T568A</h3>
+      <div class="wires"><span class="w wg"><b>1</b><em>Putih-hijau</em></span><span class="w g"><b>2</b><em>Hijau</em></span><span class="w wo"><b>3</b><em>Putih-oranye</em></span><span class="w b"><b>4</b><em>Biru</em></span><span class="w wb"><b>5</b><em>Putih-biru</em></span><span class="w o"><b>6</b><em>Oranye</em></span><span class="w wbr"><b>7</b><em>Putih-coklat</em></span><span class="w br"><b>8</b><em>Coklat</em></span></div>
+    </section>
+
+    <section class="card std" data-step="2" data-anim="left">
+      <h3>T568B</h3>
+      <div class="wires"><span class="w wo"><b>1</b><em>Putih-oranye</em></span><span class="w o"><b>2</b><em>Oranye</em></span><span class="w wg"><b>3</b><em>Putih-hijau</em></span><span class="w b"><b>4</b><em>Biru</em></span><span class="w wb"><b>5</b><em>Putih-biru</em></span><span class="w g"><b>6</b><em>Hijau</em></span><span class="w wbr"><b>7</b><em>Putih-coklat</em></span><span class="w br"><b>8</b><em>Coklat</em></span></div>
+    </section>
+
+    <div class="side">
+      <figure class="photo" style="flex: 1" data-asset="assets/20261204_123722.jpg"><div class="ph"><i>&#9635;</i><span>Foto konektor RJ45 / kabel hasil praktik</span></div><img src="assets/20261204_123722.jpg" alt="Foto konektor RJ45 / kabel hasil praktik" onerror="this.classList.add('missing')"><figcaption class="cap">Konektor RJ45 hasil praktik</figcaption></figure>
+      <p class="diffnote" data-step="3">Beda hanya di <b>pin 1, 2, 3, dan 6</b> — hijau dan oranye bertukar posisi.</p>
+    </div>
+  </div>
+
+  <div class="pair">
+    <article class="card kab" data-step="4">
+      <div>
+        <h4>Straight-through</h4>
+        <p>Kedua ujung memakai standar yang sama. Untuk perangkat berbeda jenis, mis. komputer ↔ switch.</p>
+      </div>
+      <div class="ends">
+        <div><small>Ujung 1 · T568B</small><div class="wires mini"><span class="w wo"></span><span class="w o"></span><span class="w wg"></span><span class="w b"></span><span class="w wb"></span><span class="w g"></span><span class="w wbr"></span><span class="w br"></span></div></div>
+        <div><small>Ujung 2 · T568B</small><div class="wires mini"><span class="w wo"></span><span class="w o"></span><span class="w wg"></span><span class="w b"></span><span class="w wb"></span><span class="w g"></span><span class="w wbr"></span><span class="w br"></span></div></div>
+      </div>
+    </article>
+
+    <article class="card kab" data-step="5">
+      <div>
+        <h4>Crossover</h4>
+        <p>Satu ujung T568A, ujung lain T568B. Untuk perangkat sejenis, mis. komputer ↔ komputer.</p>
+      </div>
+      <div class="ends">
+        <div><small>Ujung 1 · T568A</small><div class="wires mini"><span class="w wg"></span><span class="w g"></span><span class="w wo"></span><span class="w b"></span><span class="w wb"></span><span class="w o"></span><span class="w wbr"></span><span class="w br"></span></div></div>
+        <div><small>Ujung 2 · T568B</small><div class="wires mini"><span class="w wo"></span><span class="w o"></span><span class="w wg"></span><span class="w b"></span><span class="w wb"></span><span class="w g"></span><span class="w wbr"></span><span class="w br"></span></div></div>
+      </div>
+    </article>
+  </div>
+</div>
+
+<style>
+  .s5 {
+    --co: #ff9f2e; --cg: #3fae49; --cb: #2f7fd6; --cbr: #8b5a2b;
+    background:
+      radial-gradient(900px 600px at 100% 100%, rgba(255, 138, 31, .09), transparent 60%),
+      var(--bg);
+    overflow: hidden;
+    padding-top: 96px;
+    padding-bottom: 110px;
+
+        /* ── bagian bersama: slot foto + chip verifikasi ── */
+    .photo { position: relative; margin: 0; border-radius: 16px; overflow: hidden; border: 1px solid var(--line); background: #0a0807; min-height: 0; }
+    .photo .ph {
+      position: absolute; inset: 0; display: grid; place-content: center; justify-items: center; gap: 8px;
+      padding: 14px; text-align: center; font: 600 17px/1.3 var(--mono); letter-spacing: .05em; color: var(--dim);
+      background: repeating-linear-gradient(135deg, rgba(255, 255, 255, .035) 0 12px, transparent 12px 24px);
+    }
+    .photo .ph i { font-style: normal; font-size: 30px; opacity: .6; }
+    .photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    .photo img.missing { display: none; }
+    .photo .cap {
+      position: absolute; left: 0; right: 0; bottom: 0; padding: 30px 16px 11px;
+      font: 500 18px/1.25 var(--font); color: var(--fg);
+      background: linear-gradient(transparent, rgba(8, 6, 5, .9));
+    }
+    .vf {
+      display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px; border-radius: 9px;
+      border: 2px dashed #ffd84d; background: rgba(255, 216, 77, .12); color: #ffe27a;
+      font: 700 17px/1.1 var(--mono); letter-spacing: .03em; white-space: nowrap; vertical-align: middle;
+    }
+    .vf::before { content: "\270E"; }
+
+    header { position: relative; z-index: 2; }
+    .h-lg { font-size: 62px; }
+    .vf-wrap { position: absolute; right: 0; top: 4px; }
+
+    .top { display: grid; grid-template-columns: 560px 560px minmax(0, 1fr); gap: 24px; margin-top: 34px; }
+    .std { padding: 24px 28px 20px; }
+    .std h3 { font: 800 44px/1 var(--font); letter-spacing: -.03em; }
+
+    .wires { display: flex; gap: 8px; justify-content: center; margin-top: 16px; }
+    .w { position: relative; display: flex; flex-direction: column; align-items: center; width: 56px; }
+    .w b { width: 100%; padding: 5px 0; margin-bottom: 8px; text-align: center; font: 700 22px/1 var(--mono); color: var(--muted); border-radius: 7px; transition: background .5s, color .5s; }
+    .w::before { content: ""; order: 1; width: 100%; height: 132px; border-radius: 10px; background: var(--bg-w); box-shadow: inset 0 0 0 2px rgba(0, 0, 0, .25); }
+    .w em { order: 2; margin-top: 10px; height: 112px; font: 500 19px/1 var(--font); font-style: normal; color: var(--muted); writing-mode: vertical-rl; transform: rotate(180deg); white-space: nowrap; }
+
+    .w.o  { --bg-w: var(--co); }
+    .w.g  { --bg-w: var(--cg); }
+    .w.b  { --bg-w: var(--cb); }
+    .w.br { --bg-w: var(--cbr); }
+    .w.wo  { --bg-w: repeating-linear-gradient(135deg, #f4f4f4 0 9px, var(--co) 9px 18px); }
+    .w.wg  { --bg-w: repeating-linear-gradient(135deg, #f4f4f4 0 9px, var(--cg) 9px 18px); }
+    .w.wb  { --bg-w: repeating-linear-gradient(135deg, #f4f4f4 0 9px, var(--cb) 9px 18px); }
+    .w.wbr { --bg-w: repeating-linear-gradient(135deg, #f4f4f4 0 9px, var(--cbr) 9px 18px); }
+
+    &.diff .wires:not(.mini) .w:is(:nth-child(1), :nth-child(2), :nth-child(3), :nth-child(6)) b { background: var(--accent); color: #1a0f05; }
+
+    .side { display: flex; flex-direction: column; gap: 16px; min-width: 0; }
+    .diffnote {
+      padding: 16px 20px; border: 1px solid rgba(255, 138, 31, .5); border-radius: 16px;
+      background: linear-gradient(160deg, rgba(255, 138, 31, .16), var(--surface) 70%);
+      font-size: 23px; line-height: 1.35; color: var(--muted);
+    }
+    .diffnote b { color: var(--accent-2); font-weight: 700; }
+
+    .pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; margin-top: 22px; }
+    .kab { display: flex; justify-content: space-between; align-items: center; gap: 22px; padding: 22px 28px; }
+    .kab h4 { font: 800 34px/1 var(--font); letter-spacing: -.03em; margin-bottom: 10px; }
+    .kab p { font-size: 21px; line-height: 1.35; color: var(--muted); }
+    .ends { display: flex; flex: none; gap: 26px; }
+    .ends small { display: block; font: 600 14px/1 var(--mono); letter-spacing: .08em; color: var(--dim); white-space: nowrap; }
+
+    .wires.mini { gap: 3px; justify-content: flex-start; margin-top: 10px; }
+    .mini .w { width: 18px; }
+    .mini .w::before { height: 44px; border-radius: 5px; }
+  }
+</style>
+
+<script>
+  const page = root.querySelector('.s5');
+  onStep(n => page.classList.toggle('diff', n >= 3));
+</script>

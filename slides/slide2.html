@@ -1,0 +1,149 @@
+<div class="frame s2" data-transition="slide">
+  <header>
+    <p class="eyebrow" data-in style="--d:0">Peta pembelajaran semester</p>
+    <h2 class="h-lg" data-in style="--d:.1">Tiga materi, satu semester.</h2>
+    <p class="lead" data-in style="--d:.2">Tiga kelompok materi yang dibahas — tekan <kbd>→</kbd> untuk menelusuri.</p>
+  </header>
+
+  <div class="cols">
+    <article class="card mat lan" data-step="1" data-anim="left">
+      <div class="mat-top">
+        <span class="tag">Materi 1 · Bagian I</span>
+        <svg class="ico" viewBox="0 0 64 64" aria-hidden="true">
+          <rect x="12" y="14" width="40" height="30" rx="5" fill="none" stroke="currentColor" stroke-width="4"/>
+          <path d="M20 44v8h24v-8" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/>
+          <path d="M22 14v10M28 14v10M34 14v10M40 14v10" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <h3>Kabel LAN</h3>
+      <p class="sum">Kabel tembaga berpilin dengan konektor RJ45 — dari mengenal sampai membuat dan memakainya.</p>
+      <ul class="topics">
+        <li><b>01</b>Pengenalan &amp; jenis kabel</li>
+        <li><b>02</b>Standar warna T568A/B</li>
+        <li><b>03</b>Alat, bahan &amp; pembuatan</li>
+        <li><b>04</b>Penerapan Peer-to-Peer</li>
+      </ul>
+    </article>
+
+    <article class="card mat fo" data-step="2" data-anim="zoom">
+      <div class="mat-top">
+        <span class="tag">Materi 2 · Bagian II</span>
+        <svg class="ico" viewBox="0 0 64 64" aria-hidden="true">
+          <circle cx="32" cy="32" r="25" fill="none" stroke="currentColor" stroke-width="4"/>
+          <circle cx="32" cy="32" r="14" fill="none" stroke="currentColor" stroke-width="4"/>
+          <circle cx="32" cy="32" r="5" fill="currentColor"/>
+        </svg>
+      </div>
+      <h3>Fiber Optik</h3>
+      <p class="sum">Data berjalan sebagai cahaya di dalam serat — dari mengenal sampai menyambung dan mengujinya.</p>
+      <ul class="topics">
+        <li><b>01</b>Pengenalan &amp; jenis mode</li>
+        <li><b>02</b>Alat &amp; bahan fiber optik</li>
+        <li><b>03</b>Penyambungan &amp; konektor</li>
+        <li><b>04</b>Pengujian OPM &amp; AP</li>
+      </ul>
+    </article>
+
+    <article class="card mat ap" data-step="3" data-anim="right">
+      <div class="mat-top">
+        <span class="tag">Materi 3 · Bagian III</span>
+        <svg class="ico" viewBox="0 0 64 64" aria-hidden="true">
+          <circle cx="32" cy="46" r="4.5" fill="currentColor"/>
+          <path d="M21 36a16 16 0 0 1 22 0" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+          <path d="M13 27a27 27 0 0 1 38 0" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+          <path d="M5 18a38 38 0 0 1 54 0" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <h3>Access Point</h3>
+      <p class="sum">Pengaturan perangkat nirkabel melalui web admin router — keamanan Wi-Fi dan pembatasan akses situs.</p>
+      <ul class="topics">
+        <li><b>01</b>Akses halaman login router</li>
+        <li><b>02</b>Ubah nama Wi-Fi (SSID)</li>
+        <li><b>03</b>Keamanan &amp; password wireless</li>
+        <li><b>04</b>Konfigurasi blokir URL</li>
+      </ul>
+    </article>
+  </div>
+
+  <div class="flow" data-step="4">
+    <span class="lbl">Alur pembelajaran</span>
+    <div class="pills">
+      <span class="pill"><b>1</b>Pengenalan</span><i class="conn"></i>
+      <span class="pill"><b>2</b>Peralatan</span><i class="conn"></i>
+      <span class="pill"><b>3</b>Praktik</span><i class="conn"></i>
+      <span class="pill"><b>4</b>Konfigurasi</span><i class="conn"></i>
+      <span class="pill"><b>5</b>Pengujian</span>
+    </div>
+  </div>
+</div>
+
+<style>
+  .s2 {
+    background:
+      radial-gradient(1000px 700px at 100% 0%, rgba(255, 138, 31, .10), transparent 60%),
+      radial-gradient(900px 600px at 0% 100%, rgba(98, 178, 234, .08), transparent 60%),
+      radial-gradient(900px 600px at 50% 100%, rgba(139, 214, 154, .07), transparent 60%),
+      var(--bg);
+    overflow: hidden;
+    padding-top: 96px;
+    padding-bottom: 110px;
+
+    header { position: relative; z-index: 2; max-width: 1300px; }
+    .h-lg { font-size: 64px; }
+    .lead { font-size: 26px; margin-top: 14px; }
+
+    .cols { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; margin-top: 34px; }
+
+    .mat { --tone: var(--accent); position: relative; padding: 28px 32px 26px; overflow: hidden; }
+    .mat.lan { --tone: var(--blue); }
+    .mat.ap  { --tone: var(--green); }
+    .mat::after {
+      content: ""; position: absolute; right: -120px; top: -120px; width: 320px; height: 320px; border-radius: 50%;
+      background: radial-gradient(circle, color-mix(in srgb, var(--tone) 22%, transparent), transparent 68%);
+      pointer-events: none;
+    }
+    .mat-top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 10px; }
+    .tag { font: 600 17px/1 var(--mono); letter-spacing: .16em; text-transform: uppercase; color: var(--tone); }
+    .ico { width: 52px; height: 52px; color: var(--tone); }
+    .mat h3 { font: 800 50px/1.02 var(--font); letter-spacing: -.035em; }
+    .sum { margin-top: 12px; font-size: 21px; line-height: 1.4; color: var(--muted); min-height: 88px; }
+
+    .topics { display: grid; grid-template-columns: 1fr; gap: 0; margin-top: 16px; }
+    .topics li {
+      display: flex; align-items: baseline; gap: 14px;
+      padding: 13px 0; border-top: 1px solid var(--line);
+      font: 600 23px/1.2 var(--font);
+    }
+    .topics li b { font: 700 16px/1 var(--mono); letter-spacing: .08em; color: var(--tone); }
+
+    .flow { display: flex; align-items: center; gap: 26px; margin-top: 32px; }
+    .lbl { flex: none; width: 170px; font: 600 17px/1.4 var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--dim); }
+    .pills { display: flex; align-items: center; flex: 1; }
+    .pill {
+      flex: none; display: flex; align-items: center; gap: 12px;
+      padding: 13px 20px 13px 14px; border: 1px solid var(--line); border-radius: 999px;
+      background: var(--surface); font: 700 22px/1 var(--font);
+    }
+    .pill b {
+      display: grid; place-content: center; width: 32px; height: 32px; border-radius: 50%;
+      background: var(--accent); color: #1a0f05; font: 700 16px/1 var(--mono);
+    }
+    .conn { position: relative; flex: 1; min-width: 24px; height: 4px; border-radius: 4px; background: var(--line); }
+    .conn::before {
+      content: ""; position: absolute; right: -2px; top: -8px;
+      border-left: 14px solid rgba(255, 238, 220, .28); border-top: 10px solid transparent; border-bottom: 10px solid transparent;
+    }
+    .conn::after {
+      content: ""; position: absolute; top: 50%; left: 0; width: 14px; height: 14px; margin-top: -7px; border-radius: 50%;
+      background: var(--accent); box-shadow: 0 0 16px var(--accent);
+      animation: s2-packet 1.9s var(--ease-io) infinite;
+    }
+  }
+
+  @keyframes s2-packet {
+    0%   { left: 0; opacity: 0; }
+    15%  { opacity: 1; }
+    85%  { opacity: 1; }
+    100% { left: calc(100% - 14px); opacity: 0; }
+  }
+</style>

@@ -1,0 +1,89 @@
+/* ═════════════════════════════════════════════════════════════
+   transitions.css — transisi antar slide + animasi isi slide
+
+   Pilih transisi per slide lewat atribut di elemen ROOT slide:
+       <div class="frame s3" data-transition="flip"> …
+   Tipe tersedia: slide (default) · fade · zoom · flip
+   Mau tipe baru? Tambah blok  #stage[data-transition="nama"]  di bawah.
+   ═════════════════════════════════════════════════════════════ */
+
+/* ── Mesin dasar: tiap slide punya salah satu status ──────────
+      .is-prev   sudah dilewati
+      .is-active sedang tampil
+      .is-next   belum dilewati                                  */
+.slide {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  z-index: 1;
+  transition:
+    transform  var(--t, .9s) var(--ease-io),
+    opacity    var(--t, .9s) ease,
+    filter     var(--t, .9s) ease,
+    visibility 0s linear var(--t, .9s);   /* tetap terlihat sampai transisi selesai */
+}
+.slide.is-active {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  z-index: 2;
+  transform: none;
+  filter: none;
+  transition-delay: 0s;
+}
+
+/* dipakai engine untuk "snap" tanpa animasi */
+.slide.no-anim,
+#stage.no-anim .slide { transition: none !important; }
+
+/* ── slide: geser + parallax ─────────────────────────────── */
+#stage[data-transition="slide"] .slide.is-next { transform: translate3d(100%, 0, 0); opacity: 1; }
+#stage[data-transition="slide"] .slide.is-prev { transform: translate3d(-28%, 0, 0); opacity: 0; }
+
+/* ── fade: cross-fade halus ──────────────────────────────── */
+#stage[data-transition="fade"] .slide.is-next { transform: scale(.985); }
+#stage[data-transition="fade"] .slide.is-prev { transform: scale(1.015); }
+
+/* ── zoom: masuk dari jauh, keluar membesar + blur ───────── */
+#stage[data-transition="zoom"] .slide.is-next { transform: scale(.7);  filter: blur(18px); }
+#stage[data-transition="zoom"] .slide.is-prev { transform: scale(1.4); filter: blur(18px); }
+
+/* ── flip: putar 3D pada sumbu Y ─────────────────────────── */
+#stage[data-transition="flip"] .slide.is-next { transform: translate3d(34%, 0, 0) rotateY(-68deg); }
+#stage[data-transition="flip"] .slide.is-prev { transform: translate3d(-34%, 0, 0) rotateY(68deg); }
+
+@media (prefers-reduced-motion: reduce) {
+  #stage { --t: .01s; }
+}
+
+/* ═════════════════════════════════════════════════════════════
+   Animasi ISI slide
+   ═════════════════════════════════════════════════════════════ */
+
+/* data-in : muncul otomatis saat slide tampil, berurutan lewat --d (detik)
+     <h1 data-in style="--d:.2">…                                   */
+.slide [data-in] {
+  opacity: 0;
+  transform: translate3d(0, 48px, 0);
+  transition: opacity .9s var(--ease), transform 1s var(--ease);
+  transition-delay: 0s;
+}
+.slide.is-active [data-in] {
+  opacity: 1;
+  transform: none;
+  transition-delay: calc(var(--d, 0) * 1s + .3s);
+}
+
+/* data-step : muncul bertahap tiap tekan →  (data-step="1", "2", …)
+   variasi arah: data-anim="left" | "right" | "zoom"                */
+.slide [data-step] {
+  opacity: 0;
+  transform: translate3d(0, 40px, 0);
+  filter: blur(8px);
+  transition: opacity .7s var(--ease), transform .9s var(--ease), filter .7s var(--ease);
+}
+.slide [data-step][data-anim="left"]  { transform: translate3d(-80px, 0, 0); }
+.slide [data-step][data-anim="right"] { transform: translate3d(80px, 0, 0); }
+.slide [data-step][data-anim="zoom"]  { transform: scale(.86); }
+.slide [data-step].is-shown,
+.slide [data-step][data-anim].is-shown { opacity: 1; transform: none; filter: none; }

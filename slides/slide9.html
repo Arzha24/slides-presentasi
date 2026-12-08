@@ -1,0 +1,124 @@
+<div class="frame s9" data-transition="zoom">
+  <header>
+    <p class="eyebrow" data-in style="--d:0">Bagian II · Fiber Optik</p>
+    <h2 class="h-lg" data-in style="--d:.1">Pengenalan fiber optik</h2>
+  </header>
+
+  <div class="grid">
+    <div class="left" data-in style="--d:.2">
+      <figure class="photo" style="height: 236px" data-asset="assets/fo_kabel.jpg"><div class="ph"><i>&#9635;</i><span>Foto kabel DropCore(Fiber Optic)</span></div><img src="assets/20261207_083425.jpg" alt="Foto kabel fiber optik" onerror="this.classList.add('missing')"><figcaption class="cap">Foto kabel DropCore(Fiber Optic)</figcaption></figure>
+
+      <div class="card sec">
+        <svg viewBox="0 0 760 340" role="img" aria-label="Penampang serat optik">
+          <defs>
+            <radialGradient id="s9-core"><stop offset="0" stop-color="#fff3d1"/><stop offset=".6" stop-color="#ffb347"/><stop offset="1" stop-color="#ff8a1f"/></radialGradient>
+          </defs>
+          <circle cx="170" cy="170" r="160" fill="#3a2a1a" stroke="#8a6a3a" stroke-width="3"/>
+          <circle cx="170" cy="170" r="118" fill="#6b4f2b"/>
+          <circle cx="170" cy="170" r="76" fill="rgba(98,178,234,.30)" stroke="#62b2ea" stroke-width="3"/>
+          <circle cx="170" cy="170" r="26" fill="url(#s9-core)"/>
+          <circle cx="170" cy="170" r="26" fill="none" stroke="#ffd37a" stroke-width="3" class="ring"/>
+
+          <g stroke="#bcae9e" stroke-width="2" fill="none">
+            <line x1="259" y1="64" x2="356" y2="58"/>
+            <line x1="225" y1="185" x2="356" y2="172"/>
+            <line x1="182" y1="178" x2="356" y2="282"/>
+          </g>
+          <g fill="#fff"><circle cx="259" cy="64" r="5"/><circle cx="225" cy="185" r="5"/><circle cx="182" cy="178" r="5"/></g>
+
+          <text x="372" y="58">Coating &amp; jaket</text><text class="sm" x="372" y="86">lapisan pelindung serat</text>
+          <text x="372" y="172">Cladding</text><text class="sm" x="372" y="200">memantulkan cahaya ke inti</text>
+          <text x="372" y="282">Core (inti)</text><text class="sm" x="372" y="310">jalur rambat cahaya</text>
+        </svg>
+      </div>
+    </div>
+
+    <div class="right">
+      <ol class="points">
+        <li data-step="1">
+          <span class="n">1</span>
+          <div><h3>Pengertian</h3><p>Serat kaca tipis sebagai media transmisi data.</p></div>
+        </li>
+        <li data-step="2">
+          <span class="n">2</span>
+          <div><h3>Fungsi</h3><p>Mengirim data dengan cepat dan jarak jauh.</p></div>
+        </li>
+        <li data-step="3">
+          <span class="n">3</span>
+          <div><h3>Cara kerja</h3><p>Data dikirim sebagai sinyal cahaya di dalam inti.</p></div>
+        </li>
+      </ol>
+
+      <div class="card lp" data-step="4" data-anim="zoom">
+        <svg viewBox="0 0 760 150" role="img" aria-label="Cahaya dipantulkan di dalam inti">
+          <rect x="20" y="28" width="720" height="94" rx="14" fill="rgba(98,178,234,.18)" stroke="rgba(98,178,234,.6)" stroke-width="2"/>
+          <rect x="20" y="58" width="720" height="34" fill="rgba(255,179,71,.26)" stroke="rgba(255,179,71,.75)" stroke-width="2"/>
+          <path d="M20 75 L90 62 L170 88 L250 62 L330 88 L410 62 L490 88 L570 62 L650 88 L740 75" fill="none" stroke="rgba(255,243,209,.35)" stroke-width="3" stroke-linejoin="round"/>
+          <path class="ray" d="M20 75 L90 62 L170 88 L250 62 L330 88 L410 62 L490 88 L570 62 L650 88 L740 75" fill="none" stroke="#fff6dc" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <text x="26" y="20" class="t1">CLADDING</text><text x="26" y="112" class="t2">CORE</text>
+        </svg>
+        <p>Cahaya dipantulkan terus di dalam inti sampai ke ujung.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<style>
+  .s9 {
+    background:
+      radial-gradient(1000px 700px at 100% 100%, rgba(255, 138, 31, .12), transparent 60%),
+      radial-gradient(800px 600px at 0% 0%, rgba(98, 178, 234, .08), transparent 60%),
+      var(--bg);
+    overflow: hidden;
+
+        /* ── bagian bersama: slot foto + chip verifikasi ── */
+    .photo { position: relative; margin: 0; border-radius: 16px; overflow: hidden; border: 1px solid var(--line); background: #0a0807; min-height: 0; }
+    .photo .ph {
+      position: absolute; inset: 0; display: grid; place-content: center; justify-items: center; gap: 8px;
+      padding: 14px; text-align: center; font: 600 17px/1.3 var(--mono); letter-spacing: .05em; color: var(--dim);
+      background: repeating-linear-gradient(135deg, rgba(255, 255, 255, .035) 0 12px, transparent 12px 24px);
+    }
+    .photo .ph i { font-style: normal; font-size: 30px; opacity: .6; }
+    .photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    .photo img.missing { display: none; }
+    .photo .cap {
+      position: absolute; left: 0; right: 0; bottom: 0; padding: 30px 16px 11px;
+      font: 500 18px/1.25 var(--font); color: var(--fg);
+      background: linear-gradient(transparent, rgba(8, 6, 5, .9));
+    }
+    .vf {
+      display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px; border-radius: 9px;
+      border: 2px dashed #ffd84d; background: rgba(255, 216, 77, .12); color: #ffe27a;
+      font: 700 17px/1.1 var(--mono); letter-spacing: .03em; white-space: nowrap; vertical-align: middle;
+    }
+    .vf::before { content: "\270E"; }
+
+    header { position: relative; z-index: 2; }
+    .h-lg { font-size: 68px; }
+
+    .grid { display: grid; grid-template-columns: 800px minmax(0, 1fr); gap: 64px; margin-top: 40px; align-items: start; }
+    .left { display: flex; flex-direction: column; gap: 18px; }
+
+    .sec { padding: 14px 18px; }
+    .sec svg, .lp svg { width: 100%; display: block; }
+    .sec text { font: 700 25px var(--font); fill: var(--fg); }
+    .sec text.sm { font: 500 18px var(--mono); fill: var(--dim); }
+    .sec .ring { transform-box: fill-box; transform-origin: center; animation: s9-ring 2.2s ease-out infinite; }
+
+    .points { display: grid; gap: 12px; }
+    .points li { display: flex; gap: 22px; align-items: flex-start; padding: 20px 0 18px; border-top: 1px solid var(--line); }
+    .n { flex: none; display: grid; place-content: center; width: 46px; height: 46px; border-radius: 50%; background: var(--accent); color: #1a0f05; font: 700 22px/1 var(--mono); }
+    .points h3 { font: 800 36px/1.1 var(--font); letter-spacing: -.025em; }
+    .points p { margin-top: 8px; font-size: 25px; line-height: 1.4; color: var(--muted); }
+
+    .lp { margin-top: 18px; padding: 18px 24px 20px; }
+    .lp text { font: 600 14px var(--mono); letter-spacing: .14em; }
+    .lp .t1 { fill: #7fc0f0; }
+    .lp .t2 { fill: #ffc067; }
+    .lp .ray { stroke-dasharray: 46 330; animation: s9-ray 2.6s linear infinite; filter: drop-shadow(0 0 6px #ffb347); }
+    .lp p { margin-top: 4px; font-size: 23px; line-height: 1.35; color: var(--muted); }
+  }
+
+  @keyframes s9-ring { 0% { transform: scale(1); opacity: .95; } 100% { transform: scale(3.2); opacity: 0; } }
+  @keyframes s9-ray  { to { stroke-dashoffset: -376; } }
+</style>

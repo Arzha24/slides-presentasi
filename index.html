@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Eksplorasi Teknologi Jaringan — Presentasi</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/transitions.css">
+</head>
+<body>
+
+  <div id="viewport">
+    <!-- Stage 1920x1080 yang di-scale otomatis mengikuti ukuran layar -->
+    <div id="stage" class="no-anim" data-transition="slide">
+      <div id="slides"></div>
+
+      <div id="progress"></div>
+
+      <div id="scroll-hint" aria-hidden="true"><span>scroll</span><i></i></div>
+
+      <div id="hud">
+        <div id="counter"><b id="cur">01</b><span> / </span><span id="total">00</span></div>
+        <div class="btns">
+          <button id="btn-prev" aria-label="Slide sebelumnya" title="Sebelumnya (←)">‹</button>
+          <button id="btn-next" aria-label="Slide berikutnya" title="Berikutnya (→)">›</button>
+          <button id="btn-fs"   aria-label="Layar penuh"      title="Fullscreen (F)">F</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="loader">
+    <div class="spin"></div>
+    <p id="loader-msg">Memuat slide…</p>
+  </div>
+
+  <script src="js/slides.js"></script>
+  <script src="js/engine.js"></script>
+</body>
+</html>

@@ -1,0 +1,278 @@
+<div class="frame s13" data-transition="fade">
+  <header>
+    <p class="eyebrow" data-in style="--d:0">Bagian II · Fiber Optik</p>
+    <h2 class="h-lg" data-in style="--d:.1">Alur penyambungan fiber optik</h2>
+    <p class="lead" data-in style="--d:.2">Tujuh tahap penyambungan fusi — tekan <kbd>→</kbd></p>
+    <p class="warn" data-in style="--d:.3"><b>⚠ Keselamatan</b>Ikuti arahan guru saat menangani serat dan sisa potongannya. Jangan melihat langsung ke ujung serat atau konektor.</p>
+  </header>
+
+  <div class="grid">
+    <!-- Panel Kiri: Preview Foto Besar Dinamis -->
+    <div class="preview-col" data-in style="--d:.25">
+      <figure class="photo stage-photo">
+        <div class="ph"><i>&#9635;</i><span class="ph-label">Foto fusion splicer (fokus utama)</span></div>
+        <img class="stage-img" src="assets/20261204_114934.jpg" alt="Preview penyambungan fiber optik" onerror="this.classList.add('missing')">
+        <figcaption class="stage-cap">
+          <span class="stage-badge">Mesin Utama</span>
+          <strong class="stage-title">Fusion Splicer — Penyambung Serat</strong>
+          <small class="stage-desc">Tekan panah kanan atau klik tahapan di samping untuk memperbesar foto tiap proses penyambungan.</small>
+        </figcaption>
+      </figure>
+    </div>
+
+    <!-- Panel Kanan: 7 Tahap Penyambungan Vertikal -->
+    <ol class="steps">
+      <li data-step="1" data-idx="1">
+        <span class="n">1</span>
+        <div>
+          <h3>Menyiapkan kabel &amp; protection sleeve</h3>
+          <p>Siapkan kabel FO, splicer, dan masukkan <b>protection sleeve</b> ke kabel lebih dulu.</p>
+        </div>
+      </li>
+      <li data-step="2" data-idx="2">
+        <span class="n">2</span>
+        <div>
+          <h3>Mengupas lapisan pelindung</h3>
+          <p>Kupas jaket luar memakai <i>drop core stripper</i> dan coating dengan <i>fiber stripper</i>.</p>
+        </div>
+      </li>
+      <li data-step="3" data-idx="3">
+        <span class="n">3</span>
+        <div>
+          <h3>Membersihkan serat</h3>
+          <p>Usap kedua ujung serat memakai tisu alkohol agar bebas debu dan kotoran.</p>
+        </div>
+      </li>
+      <li data-step="4" data-idx="4">
+        <span class="n">4</span>
+        <div>
+          <h3>Memotong ujung dengan cleaver</h3>
+          <p>Potong kedua ujung serat menggunakan <b>fiber cleaver</b> agar bidang potong rata.</p>
+        </div>
+      </li>
+      <li data-step="5" data-idx="5">
+        <span class="n">5</span>
+        <div>
+          <h3>Menempatkan serat di fusion splicer</h3>
+          <p>Kedua ujung serat diposisikan sejajar pada dudukan di dalam mesin splicer.</p>
+        </div>
+      </li>
+      <li data-step="6" data-idx="6">
+        <span class="n">6</span>
+        <div>
+          <h3>Melakukan penyambungan (Fusion)</h3>
+          <p>Dua serat dilebur menjadi satu, lalu <b>protection sleeve</b> dipanaskan di <i>heater</i>.</p>
+        </div>
+      </li>
+      <li class="hl" data-step="7" data-idx="7">
+        <span class="n">7</span>
+        <div>
+          <h3>Hasil terminasi &amp; penyambungan</h3>
+          <p>Sambungan terlindungi rapat dengan hasil estimasi redaman sangat kecil.</p>
+        </div>
+      </li>
+    </ol>
+  </div>
+</div>
+
+<style>
+  .s13 {
+    background:
+      radial-gradient(1000px 700px at 100% 0%, rgba(255, 138, 31, .11), transparent 60%),
+      var(--bg);
+    overflow: hidden;
+    padding-top: 90px;
+    padding-bottom: 105px;
+
+    .photo { position: relative; margin: 0; border-radius: 22px; overflow: hidden; border: 1px solid var(--line); background: #0a0807; }
+    .photo .ph {
+      position: absolute; inset: 0; display: grid; place-content: center; justify-items: center; gap: 10px;
+      padding: 24px; text-align: center; font: 600 18px/1.35 var(--mono); letter-spacing: .05em; color: var(--dim);
+      background: repeating-linear-gradient(135deg, rgba(255, 255, 255, .035) 0 12px, transparent 12px 24px);
+    }
+    .photo .ph i { font-style: normal; font-size: 38px; opacity: .6; }
+    .photo img {
+      position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
+      transition: opacity .35s var(--ease), transform .5s var(--ease);
+    }
+    .photo img.missing { display: none; }
+    .photo img.swapping { opacity: .25; transform: scale(1.02); }
+
+    header { position: relative; z-index: 2; }
+    .eyebrow { margin-bottom: 16px; }
+    .h-lg { font-size: 62px; }
+    .lead { font-size: 25px; margin-top: 12px; }
+
+    .warn {
+      position: absolute; right: 0; top: 0; width: 600px; padding: 14px 20px;
+      border: 1px solid rgba(255, 138, 31, .55); border-radius: 16px;
+      background: linear-gradient(160deg, rgba(255, 138, 31, .16), var(--surface) 70%);
+      font-size: 18px; line-height: 1.38; color: var(--muted);
+    }
+    .warn b { display: block; margin-bottom: 4px; font: 700 15px/1 var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--accent-2); }
+
+    .grid { display: grid; grid-template-columns: 640px minmax(0, 1fr); gap: 48px; margin-top: 28px; align-items: stretch; }
+
+    /* ── Panel Kiri: Foto Besar ─────────────────────────────── */
+    .preview-col { display: flex; }
+    .stage-photo { width: 100%; height: 636px; box-shadow: 0 24px 60px rgba(0, 0, 0, .55); }
+    .stage-cap {
+      position: absolute; left: 0; right: 0; bottom: 0;
+      padding: 64px 26px 22px;
+      background: linear-gradient(transparent, rgba(8, 6, 5, .78) 38%, rgba(8, 6, 5, .96));
+      display: flex; flex-direction: column; gap: 6px;
+    }
+    .stage-badge {
+      align-self: flex-start;
+      padding: 5px 12px; border-radius: 8px;
+      background: var(--accent); color: #1a0f05;
+      font: 800 14px/1 var(--mono); letter-spacing: .1em; text-transform: uppercase;
+    }
+    .stage-badge.is-green { background: var(--green); color: #0b180e; }
+    .stage-title { font: 800 28px/1.15 var(--font); color: var(--fg); letter-spacing: -.02em; }
+    .stage-desc { font: 400 18px/1.35 var(--font); color: var(--muted); }
+
+    /* ── Panel Kanan: 7 Langkah Penyambungan ────────────────── */
+    .steps { position: relative; display: grid; gap: 6px; align-content: space-between; }
+    .steps::before { content: ""; position: absolute; left: 21px; top: 30px; bottom: 30px; width: 3px; background: var(--line); }
+    .steps::after {
+      content: ""; position: absolute; left: 21px; top: 30px; width: 3px;
+      height: calc((max(var(--step, 0), 1) - 1) / 6 * (100% - 60px));
+      background: linear-gradient(var(--accent), var(--accent-2));
+      box-shadow: 0 0 14px rgba(255, 138, 31, .6);
+      transition: height .8s var(--ease);
+    }
+    .steps li {
+      position: relative; z-index: 1;
+      display: flex; align-items: center; gap: 18px;
+      padding: 6px 14px 6px 0; border-radius: 14px;
+      cursor: pointer; transition: background .25s;
+    }
+    .steps li:hover { background: rgba(255, 255, 255, .03); }
+    .steps li.is-current .n {
+      background: var(--accent); color: #1a0f05;
+      box-shadow: 0 0 24px rgba(255, 138, 31, .8);
+    }
+    .steps li.is-current h3 { color: var(--accent-2); }
+
+    .n {
+      flex: none; display: grid; place-content: center;
+      width: 44px; height: 44px; border-radius: 50%;
+      background: var(--bg); border: 3px solid var(--accent);
+      color: var(--fg); font: 700 20px/1 var(--mono);
+      transition: background .3s, color .3s, box-shadow .3s;
+    }
+    li.hl .n { background: var(--accent); color: #1a0f05; box-shadow: 0 0 26px rgba(255, 138, 31, .7); }
+    li.hl.is-current .n { background: var(--green); border-color: var(--green); color: #0b180e; box-shadow: 0 0 26px rgba(139, 214, 154, .8); }
+    li.hl.is-current h3 { color: var(--green); }
+
+    .steps h3 { font: 700 24px/1.15 var(--font); letter-spacing: -.015em; transition: color .25s; }
+    .steps p { margin-top: 3px; font-size: 18px; line-height: 1.3; color: var(--muted); }
+    .steps p b { color: var(--fg); font-weight: 600; }
+    .steps p i { color: var(--accent-2); font-style: italic; }
+
+    .loss-pill {
+      display: inline-block; margin-left: 8px; padding: 3px 10px; border-radius: 999px;
+      background: rgba(139, 214, 154, .16); border: 1px solid rgba(139, 214, 154, .5);
+      color: var(--green); font: 700 15px/1.1 var(--mono); vertical-align: middle;
+    }
+  }
+</style>
+
+<script>
+  const STAGE_DATA = [
+    {
+      src: 'assets/20261204_114934.jpg',
+      badge: 'Mesin Utama',
+      green: false,
+      title: 'Fusion Splicer — Penyambung Serat',
+      desc: 'Tekan panah kanan atau klik tahapan di samping untuk memperbesar foto tiap proses penyambungan.'
+    },
+    {
+      src: 'assets/20261207_083425.jpg',
+      badge: 'Tahap 01 · Persiapan',
+      green: false,
+      title: 'Menyiapkan Kabel & Protection Sleeve',
+      desc: 'Siapkan kabel FO, mesin splicer, dan masukkan selongsong protection sleeve ke kabel lebih dulu.'
+    },
+    {
+      src: 'assets/20261207_083524.jpg',
+      badge: 'Tahap 02 · Pengupasan',
+      green: false,
+      title: 'Mengupas Lapisan Pelindung',
+      desc: 'Kupas jaket luar kabel memakai drop core stripper dan coating serat dengan fiber stripper.'
+    },
+    {
+      src: 'assets/20261207_083603.jpg',
+      badge: 'Tahap 03 · Pembersihan',
+      green: false,
+      title: 'Membersihkan Serat',
+      desc: 'Bersihkan kedua ujung serat memakai tisu alkohol agar bebas dari debu dan kotoran.'
+    },
+    {
+      src: 'assets/20261207_083653.jpg',
+      badge: 'Tahap 04 · Cleaving',
+      green: false,
+      title: 'Memotong Ujung dengan Cleaver',
+      desc: 'Potong kedua ujung serat menggunakan fiber cleaver agar bidang potongnya rata 90°.'
+    },
+    {
+      src: 'assets/IMG-20261208-WA0039.jpg',
+      badge: 'Tahap 05 · Posisi Serat',
+      green: false,
+      title: 'Menempatkan Serat di Fusion Splicer',
+      desc: 'Kedua ujung serat diposisikan sejajar pada dudukan di dalam mesin fusion splicer.'
+    },
+    {
+      src: 'assets/IMG-20261208-WA0031.jpg',
+      badge: 'Tahap 06 · Penyambungan',
+      green: false,
+      title: 'Melakukan Peleburan & Pemanasan Sleeve',
+      desc: 'Dua serat dilebur menjadi satu dengan busur listrik, lalu protection sleeve dipanaskan di heater.'
+    },
+    {
+      src: 'assets/WhatsApp Image 2026-11-28 at 9.07.06 PM.jpeg',
+      badge: 'Tahap 07 · Hasil Akhir',
+      green: true,
+      title: 'Hasil Terminasi & Penyambungan (Btw 0.01)',
+      desc: 'Hasil penyambungan serat optik selesai dan terlindungi rapat dengan estimasi loss 0.01.'
+    }
+  ];
+
+  const imgEl = root.querySelector('.stage-img');
+  const phLabel = root.querySelector('.ph-label');
+  const badgeEl = root.querySelector('.stage-badge');
+  const titleEl = root.querySelector('.stage-title');
+  const descEl = root.querySelector('.stage-desc');
+  const items = [...root.querySelectorAll('[data-idx]')];
+  let activeIdx = 0;
+
+  function renderStage(idx) {
+    activeIdx = idx;
+    const d = STAGE_DATA[idx] || STAGE_DATA[0];
+    items.forEach(el => el.classList.toggle('is-current', Number(el.dataset.idx) === idx));
+
+    badgeEl.textContent = d.badge;
+    badgeEl.classList.toggle('is-green', Boolean(d.green));
+    titleEl.textContent = d.title;
+    descEl.textContent = d.desc;
+    phLabel.textContent = d.title;
+
+    if (imgEl.getAttribute('src') !== d.src) {
+      imgEl.classList.add('swapping');
+      imgEl.classList.remove('missing');
+      imgEl.src = d.src;
+      requestAnimationFrame(() => imgEl.classList.remove('swapping'));
+    }
+  }
+
+  items.forEach(el => {
+    el.addEventListener('click', () => {
+      const idx = Number(el.dataset.idx);
+      if (el.classList.contains('is-shown')) renderStage(idx);
+    });
+  });
+
+  onStep(n => renderStage(n));
+  onEnter(() => renderStage(activeIdx));
+</script>
